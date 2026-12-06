@@ -1,0 +1,4 @@
+rootfs/
+init
+init.o
+initramfs.cpio.gz

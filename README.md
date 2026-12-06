@@ -1,6 +1,6 @@
 # Smallest PID 1 System Possible
 
-Loads kernel and enters an endless loop.
+Loads kernel, prints a message and enters an endless loop.
 
 # How to run
 
